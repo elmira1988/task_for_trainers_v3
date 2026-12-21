@@ -1,0 +1,12 @@
+{
+    "require": {
+        "arhitector/yandex": "^2.3",
+        "php-http/message-factory": "*",
+        "nyholm/psr7": "*"
+    },
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    }
+}

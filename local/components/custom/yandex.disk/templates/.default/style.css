@@ -1,0 +1,292 @@
+.yd-app {
+    max-width: 1000px;
+    margin: 24px 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #1f2937;
+}
+.yd-header {
+    margin-bottom: 18px;
+}
+.yd-header-nav {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.yd-back-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #f3f4f6;
+    color: #1f2937;
+    text-decoration: none !important;
+    font-size: 18px;
+    font-weight: 600;
+    transition: background 0.15s;
+}
+.yd-back-btn:hover {
+    background: #e5e7eb;
+}
+.yd-title {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* Верхняя панель кнопок */
+.yd-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+.yd-inline-action {
+    margin: 0;
+}
+.yd-hidden-file {
+    display: none;
+}
+.yd-btn {
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.15s, transform 0.1s;
+}
+.yd-btn-upload {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    background: #ffdb4d;
+    color: #111827;
+    font-weight: 600;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+}
+.yd-btn-upload:hover {
+    background: #ffd11a;
+}
+.yd-btn-upload:active {
+    transform: scale(0.98);
+}
+.yd-btn-new-folder {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    background: #f3f4f6;
+    color: #1f2937;
+    font-weight: 600;
+    border: 1px solid #e5e7eb;
+}
+.yd-btn-new-folder:hover {
+    background: #e5e7eb;
+    border-color: #d1d5db;
+}
+
+.yd-btn-new-folder {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    background: #ffffff;
+    color: #1f2937;
+    font-weight: 600;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+.yd-btn-new-folder:hover {
+    background: #f8fafc;
+    border-color: #cbd5e1;
+}
+
+/* Таблица файлов */
+.yd-empty {
+    padding: 24px;
+    text-align: center;
+    background: #ffffff;
+    border: 1px dashed #cbd5e1;
+    border-radius: 12px;
+    color: #6b7280;
+}
+.yd-table-wrap {
+    overflow-x: auto;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+.yd-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    background: #ffffff;
+}
+.yd-table th {
+    background: #f8fafc;
+    text-align: left;
+    padding: 12px 16px;
+    font-weight: 600;
+    color: #475569;
+    border-bottom: 1px solid #e2e8f0;
+}
+.yd-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #f1f5f9;
+}
+.yd-table tbody tr:last-child td {
+    border-bottom: none;
+}
+.yd-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+/* Кнопки действий в строке */
+.yd-actions-group {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+}
+.yd-actions-group form {
+    margin: 0;
+}
+.yd-app .yd-btn-download,
+.yd-app .yd-btn-edit,
+.yd-app .yd-btn-danger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: none !important;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none !important;
+    box-sizing: border-box;
+    transition: background 0.15s;
+}
+.yd-app .yd-btn-download {
+    background: #eff6ff;
+    color: #2563eb !important;
+}
+.yd-app .yd-btn-download:hover {
+    background: #dbeafe;
+}
+.yd-app .yd-btn-edit {
+    background: #f3f4f6;
+    color: #374151;
+}
+.yd-app .yd-btn-edit:hover {
+    background: #e5e7eb;
+    color: #111827;
+}
+.yd-app .yd-btn-danger {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+.yd-app .yd-btn-danger:hover {
+    background: #fecaca;
+}
+
+/* Модальные окна */
+.yd-modal-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(17, 24, 39, 0.45);
+    backdrop-filter: blur(2px);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+}
+.yd-modal-backdrop.is-open {
+    display: flex;
+}
+.yd-modal-box {
+    background: #fff;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 14px;
+    padding: 20px 24px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15);
+    animation: ydModalFade 0.15s ease-out;
+}
+@keyframes ydModalFade {
+    from { opacity: 0; transform: scale(0.96); }
+    to { opacity: 1; transform: scale(1); }
+}
+.yd-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+.yd-modal-header h4 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #111827;
+}
+.yd-modal-close {
+    background: none;
+    border: none;
+    font-size: 18px;
+    color: #6b7280;
+    cursor: pointer;
+    padding: 4px;
+}
+.yd-modal-close:hover {
+    color: #111827;
+}
+.yd-modal-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #4b5563;
+    margin-bottom: 6px;
+}
+.yd-modal-input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    border: 2px solid #ffdb4d;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    margin-bottom: 18px;
+}
+.yd-modal-box .yd-modal-select {
+    display: block !important;
+    width: 100% !important;
+    height: 42px !important;
+    box-sizing: border-box !important;
+    padding: 8px 12px !important;
+    border: 2px solid #e5e7eb !important;
+    border-radius: 8px !important;
+    font-size: 14px !important;
+    background: #fff !important;
+    margin-bottom: 20px !important;
+    outline: none;
+}
+.yd-modal-box .yd-modal-select:focus {
+    border-color: #ffdb4d !important;
+}
+.yd-modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+.yd-btn-cancel {
+    background: #f3f4f6;
+    color: #374151;
+    padding: 10px 16px;
+    font-weight: 500;
+}
+.yd-btn-cancel:hover {
+    background: #e5e7eb;
+}
