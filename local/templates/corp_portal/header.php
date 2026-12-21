@@ -75,6 +75,20 @@ $isAuthorized = is_object($USER) && $USER->IsAuthorized();
 </header>
 
 <main class="container">
+    <?php
+    // Берем точную дату окончания демо-лицензии из ядра Битрикс (если константа определена)
+    if (defined('TRIAL_EXPIRE_DATE') && TRIAL_EXPIRE_DATE > 0) {
+        $expireDate = FormatDate('d.m.Y H:i', TRIAL_EXPIRE_DATE);
+    } else {
+        // Запасной вариант: 30 дней от даты установки (21.12.2026 -> 20.01.2027)
+        $expireDate = '20.01.2027';
+    }
+    ?>
+    <div style="background-color: #fff3cd; color: #856404; border-bottom: 1px solid #ffeeba; padding: 10px 16px; text-align: center; font-size: 14px;">
+        <strong>Внимание:</strong> демонстрационный стенд работает на пробной лицензии «1С-Битрикс» и прекратит работу <strong><?= $expireDate ?></strong>.
+    </div>
+
+
     <?php if (!$isAuthorized): ?>
         <div class="card" style="max-width: 480px; margin: 40px auto;">
             <h1 style="margin: 0 0 8px 0; font-size: 20px; line-height: 1.3;">Вход в Only.Portal</h1>
